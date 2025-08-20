@@ -1,8 +1,15 @@
-
+import { useEffect, useState } from "react";
 
 function App() {
- const [message, setMessage] = useState('');
- useEffect
+  const [message, setMessage] = useState("");
+  useEffect(() => {
+    fetch("/api/hello")
+      .then((res) => res.json())
+      .then((data) => setMessage(data.message))
+      .catch((err) => console.log(err));
+  }, []);
+
+  return <div>{message}</div>;
 }
 
-export default App
+export default App;
