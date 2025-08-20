@@ -9,7 +9,7 @@ function App() {
       .catch((err) => console.log(err));
   }, []);
 
-  return <div>{message}</div>;
+  return <p className="font-bold p-4 text-3xl">{message}</p>;
 }
 
 export default App;
