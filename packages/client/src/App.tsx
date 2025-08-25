@@ -1,19 +1,9 @@
-import { useEffect, useState } from "react";
-import { Button } from "./components/ui/button";
+import ReviewList from "./components/reviews/ReviewList";
 
 function App() {
-   const [message, setMessage] = useState("");
-   useEffect(() => {
-      fetch("/api/hello")
-         .then((res) => res.json())
-         .then((data) => setMessage(data.message))
-         .catch((err) => console.log(err));
-   }, []);
-
    return (
-      <div className="p-4">
-         <p className="font-bold p-4 text-3xl">{message}</p>
-         <Button>Click me</Button>
+      <div className="h-screen p-4">
+         <ReviewList productId={2} />
       </div>
    );
 }

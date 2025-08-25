@@ -5,10 +5,12 @@
   "private": true,
   "devDependencies": {
     "@types/bun": "latest",
-    "concurrently": "^9.2.0"
+    "concurrently": "^9.2.0",
+    "husky": "^9.1.7"
   },
   "scripts": {
-    "dev": "bun run index.ts"
+    "dev": "bun run index.ts",
+    "prepare": "husky"
   },
   "peerDependencies": {
     "typescript": "^5"
