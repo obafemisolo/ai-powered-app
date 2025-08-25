@@ -1,20 +1,20 @@
 {
-   "name": "my-app",
-   "module": "index.ts",
-   "type": "module",
-   "private": true,
-   "devDependencies": {
-      "@types/bun": "latest",
-      "concurrently": "^9.2.0"
-   },
-   "scripts": {
-      "dev": "bun run index.ts",
-      "prepare": "husky"
-   },
-   "peerDependencies": {
-      "typescript": "^5"
-   },
-   "workspaces": [
-      "packages/*"
-   ]
+  "name": "my-app",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest",
+    "concurrently": "^9.2.0"
+  },
+  "scripts": {
+    "dev": "node init && bun run index.ts",
+    "prepare": "husky"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "workspaces": [
+    "packages/*"
+  ]
 }

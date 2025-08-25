@@ -1,15 +1,18 @@
-# my-app
+## About
 
-To install dependencies:
+This project is built by following the "Building AI Powered Applications" course by [Code with Mosh](https://codewithmosh.com). It demonstrates practical techniques for integrating AI features into modern JavaScript applications using Bun.
 
-```bash
-bun install
-```
+## Features
 
-To run:
+-  Hands-on examples from the course
+-  AI-powered functionality
+-  Modern JavaScript/TypeScript codebase
+-  Fast development with Bun
 
-```bash
-bun run index.ts
-```
+## Getting Started
 
-This project was created using `bun init` in bun v1.2.20. [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.
+Follow the course instructions and refer to the code in this repository to learn how to build and run AI-powered apps with Bun.
+
+## License
+
+This project is for educational purposes, based on the Code with Mosh course content.

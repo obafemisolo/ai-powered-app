@@ -9,8 +9,8 @@
     "prisma": "^6.14.0"
   },
   "scripts": {
-    "start": "bun run index.ts",
-    "dev": "bun --watch run index.ts"
+    "start": "node init && bun run index.ts",
+    "dev": "node init && bun --watch run index.ts"
   },
   "peerDependencies": {
     "typescript": "^5"
